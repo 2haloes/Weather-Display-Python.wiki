@@ -24,15 +24,15 @@ ApiKey - This needs to be obtained from the DarkSky website by signing up as a d
 Now, you can load the program, it's likely possible to drag and drop the file into the command line to make things easier 
 
 Windows:  
-`python "C:\users\2haloes\Weather Display Python\Weather_display.py"`  
+`python "C:\users\[USERNAME]\Weather Display Python\Weather_display.py"`  
 Linux (check the python command for python 3.x):  
-`python3 "/home/haloes/Weather Display Python/Weather_display.py"`
+`python3 "/home/[USERNAME]/Weather Display Python/Weather_display.py"`
 
 If this results in an obscure odd error, please try the gif version of the program before reporting any issues as the gif version has better compatibility  
 
 Windows:  
-`python "C:\users\2haloes\Weather Display Python\Weather_display_gif.py"`  
+`python "C:\users\[USERNAME]\Weather Display Python\Weather_display_gif.py"`  
 Linux (check the python command for python 3.x):  
-`python3 "/home/haloes/Weather Display Python/Weather_display_gif.py"`
+`python3 "/home/[USERNAME]/Weather Display Python/Weather_display_gif.py"`
 
 After this, it should load and display the current and daily weather
