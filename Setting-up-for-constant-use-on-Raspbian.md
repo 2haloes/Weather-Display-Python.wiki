@@ -39,4 +39,13 @@ Hidden=false
 NOTE: The second part of the Exec line should point to the Weather Display gif file, the one here is based on using the git clone command above  
 Now press Ctrl+x, press "y" then enter and it should save the file
 
-After this, restarting should load everything properly with the weather display showing full screen after loading
+Finally, use the following command to set the settings for the program  
+`nano /home/pi/Weather-Display-Python/DarkSkyConfig.py`
+
+NOTE: Like the Exec line from the last file, this is dependent on where the program was downloaded to, the DarkSkyConfig.py file is in the same folder as the Weather_Display_fig.py file
+
+Now edit the values, there are online services to find the lat and long of where you want to load the weather from, it's perfectly alright to keep the units to auto, finally, the api key needs to be obtained from the DarkSky website
+
+Finally press Ctrl+x then "y" then enter
+
+After this, restarting should load everything properly with the weather display showing full screen after loading the desktop
