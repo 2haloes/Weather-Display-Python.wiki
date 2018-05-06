@@ -4,10 +4,10 @@ Setting up the weather display is rather simple and doesn't require much technic
 
 ## Downloading
 
-First, you will need to download the weather display, this guide will assume being downloaded in the home folder (C:\Users\[USERNAME] or /home/[USERNAME]/) and will try to provide Windows and Linux explanations (Sorry, I don't own or use a Mac)
+First, you will need to download the weather display, this guide will assume being downloaded in the home folder (C:\Users\\[USERNAME] or /home/[USERNAME]/) and will try to provide Windows and Linux explanations (Sorry, I don't own or use a Mac)
 
 If you have git installed, you can use  
-`git clone --branch Release-1.0.0 https://github.com/2haloes/Weather-Display-Python.git`  
+`git clone --branch Release-1.0.1 https://github.com/2haloes/Weather-Display-Python.git`  
 Or download and unzip from the release  
 https://github.com/2haloes/Weather-Display-Python/archive/1.0.1.zip
 
