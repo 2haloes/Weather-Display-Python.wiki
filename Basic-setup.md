@@ -9,7 +9,7 @@ First, you will need to download the weather display, this guide will assume bei
 If you have git installed, you can use  
 `git clone --branch Release-1.0.0 https://github.com/2haloes/Weather-Display-Python.git`  
 Or download and unzip from the release  
-https://github.com/2haloes/Weather-Display-Python/archive/1.0.0.zip
+https://github.com/2haloes/Weather-Display-Python/archive/1.0.1.zip
 
 ## Config
 
