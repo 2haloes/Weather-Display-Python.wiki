@@ -13,4 +13,4 @@ Raspbian comes with Python3 preinstalled (requires using the gif script)
 
 ## Other possible requirements
 
-Python 3.6/Tkinter 8.6 required to use the main script, the gif script can be used if this requirement is not met
+Python 3.6/Tkinter 8.6 required to use the main script, the gif script can be used if an older version of Python/Tkinter is used
