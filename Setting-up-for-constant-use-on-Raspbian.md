@@ -25,7 +25,7 @@ Then exit using Ctrl+x (if using nano) press "y" and then enter to save the file
 
 Now would be a good idea to download the program if you haven't already, I recommend that you clone from the home folder with the following commands  
 `cd ~`  
-`git clone --branch Release-1.0.0 https://github.com/2haloes/Weather-Display-Python.git`
+`git clone --branch Release-1.0.1 https://github.com/2haloes/Weather-Display-Python.git`
 
 After this, use the command  
 `nano ~/.config/autostart/weather_display.desktop`
