@@ -19,7 +19,8 @@ In the downloaded files, there should be a file called DarkSkyConfig.py, open th
 
 Lat and long - This is the location to get information on, there are a few online services that can find the lat and long of a location  
 Units - This should be fine on auto, the config file contains the details of all of the options  
-ApiKey - This needs to be obtained from the DarkSky website by signing up as a developer, without this, the program can't get any values
+ApiKey - This needs to be obtained from the DarkSky website by signing up as a developer, without this, the program can't get any values  
+Language - This [[takes these inputs|Languages]] and changes the language of the summary. By default, it is set to English
 
 ## Launching 
 
