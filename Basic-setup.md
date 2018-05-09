@@ -7,9 +7,11 @@ Setting up the weather display is rather simple and doesn't require much technic
 First, you will need to download the weather display, this guide will assume being downloaded in the home folder (C:\Users\\[USERNAME] or /home/[USERNAME]/) and will try to provide Windows and Linux explanations (Sorry, I don't own or use a Mac)
 
 If you have git installed, you can use  
-`git clone --branch Release-1.0.1 https://github.com/2haloes/Weather-Display-Python.git`  
+`git clone --branch Release-latest https://github.com/2haloes/Weather-Display-Python.git`  
 Or download and unzip from the release  
-https://github.com/2haloes/Weather-Display-Python/archive/1.0.1.zip
+https://github.com/2haloes/Weather-Display-Python/releases/latest  
+(Or use the direct link below)  
+https://github.com/2haloes/Weather-Display-Python/archive/1.1.0.zip
 
 ## Config
 
@@ -27,6 +29,8 @@ Windows:
 `python "C:\users\[USERNAME]\Weather Display Python\Weather_display.py"`  
 Linux (check the python command for python 3.x):  
 `python3 "/home/[USERNAME]/Weather Display Python/Weather_display.py"`
+
+### NOTE: The next section applies to versions below release 1.1.0 (If Weather_Display_gif.py is included then it is below release 1.1.0)
 
 If this results in an obscure odd error, please try the gif version of the program before reporting any issues as the gif version has better compatibility  
 
