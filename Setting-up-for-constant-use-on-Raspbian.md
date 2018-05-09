@@ -25,24 +25,24 @@ Then exit using Ctrl+x (if using nano) press "y" and then enter to save the file
 
 Now would be a good idea to download the program if you haven't already, I recommend that you clone from the home folder with the following commands  
 `cd ~`  
-`git clone --branch Release-1.0.1 https://github.com/2haloes/Weather-Display-Python.git`
+`git clone --branch Release-Latest https://github.com/2haloes/Weather-Display-Python.git`
 
 After this, use the command  
 `nano ~/.config/autostart/weather_display.desktop`
 And enter the following information  
 [Desktop Entry]  
 Name=Weather Display  
-Exec=/usr/bin/python3 /home/pi/Weather-Display-Python/Weather_display_gif.py -f  
+Exec=/usr/bin/python3 /home/pi/Weather-Display-Python/Weather_display.py -f  
 Type=Application  
 Hidden=false  
 
-NOTE: The second part of the Exec line should point to the Weather Display gif file, the one here is based on using the git clone command above  
+NOTE: The second part of the Exec line should point to the Weather Display file, the one here is based on using the git clone command above  
 Now press Ctrl+x, press "y" then enter and it should save the file
 
 Finally, use the following command to set the settings for the program  
 `nano /home/pi/Weather-Display-Python/DarkSkyConfig.py`
 
-NOTE: Like the Exec line from the last file, this is dependent on where the program was downloaded to, the DarkSkyConfig.py file is in the same folder as the Weather_Display_fig.py file
+NOTE: Like the Exec line from the last file, this is dependent on where the program was downloaded to, the DarkSkyConfig.py file is in the same folder as the Weather_Display.py file
 
 Now edit the values, there are online services to find the lat and long of where you want to load the weather from, it's perfectly alright to keep the units to auto, finally, the api key needs to be obtained from the DarkSky website
 
